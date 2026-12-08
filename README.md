@@ -29,18 +29,11 @@ AIとのセッションが長くなると、序盤に伝えた指示や制約、
 
 ## インストール
 
-### Skills Manager を使う場合
+このリポジトリの `SKILL.md` を、利用しているエージェントのスキルディレクトリ（例：`~/.claude/skills/session-anchor/SKILL.md`）へ配置します。
 
 ```bash
-skills-manager-cli skills install https://github.com/iiinno/session-anchor
-skills-manager-cli skills deploy session-anchor --agent claude_code
+git clone https://github.com/iiinno/session-anchor.git ~/.claude/skills/session-anchor
 ```
-
-配布先の `--agent` には利用しているエージェント（`claude_code`、`codex`、`antigravity`、`gemini_cli` など）を指定してください。
-
-### 手動で配置する場合
-
-このリポジトリの `SKILL.md` を、利用しているエージェントのスキルディレクトリ（例：`~/.claude/skills/session-anchor/SKILL.md`）へコピーします。
 
 ## 使い方
 
