@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 380" width="100%" role="img" aria-label="普通の圧縮とsession-anchorの比較図解">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --panel: #f8fafc;
+      --border: #cbd5e1;
+      --text: #0f172a;
+      --muted: #475569;
+      --bad-bg: #fef2f2;
+      --bad-border: #ef4444;
+      --bad-text: #b91c1c;
+      --good-bg: #eff6ff;
+      --good-border: #2563eb;
+      --good-text: #1d4ed8;
+      --ok-bg: #ecfdf5;
+      --ok-border: #10b981;
+      --ok-text: #047857;
+      --card-bg: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1117;
+        --panel: #161b22;
+        --border: #30363d;
+        --text: #f0f6fc;
+        --muted: #8b949e;
+        --bad-bg: #2d1619;
+        --bad-border: #f85149;
+        --bad-text: #ffa198;
+        --good-bg: #13233a;
+        --good-border: #58a6ff;
+        --good-text: #79c0ff;
+        --ok-bg: #102a22;
+        --ok-border: #3fb950;
+        --ok-text: #56d364;
+        --card-bg: #1c2128;
+      }
+    }
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", "Noto Sans JP", sans-serif; }
+  </style>
+
+  <rect width="820" height="380" rx="10" fill="var(--bg)" />
+
+  <!-- Header -->
+  <text x="410" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="var(--text)">なぜ「普通の圧縮」だと最初の指示を忘れるの？</text>
+  <text x="410" y="54" text-anchor="middle" font-size="12" fill="var(--muted)">たとえ話：会議が長くなったら、議事録とは別に「ルールカード」を1枚残しておく</text>
+
+  <!-- Left Panel: Normal Compact -->
+  <rect x="20" y="72" width="370" height="288" rx="8" fill="var(--panel)" stroke="var(--bad-border)" stroke-width="1.5" />
+  <text x="205" y="98" text-anchor="middle" font-size="14" font-weight="700" fill="var(--bad-text)">これまでの /compact（普通の圧縮）</text>
+
+  <rect x="44" y="114" width="322" height="58" rx="6" fill="var(--card-bg)" stroke="var(--border)" stroke-width="1.2" />
+  <text x="205" y="138" text-anchor="middle" font-size="13" font-weight="600" fill="var(--text)">1ターン目のルール ＋ 2〜20ターン目の作業</text>
+  <text x="205" y="158" text-anchor="middle" font-size="11" fill="var(--muted)">全部が同じ箱にごちゃ混ぜで入っている</text>
+
+  <!-- Arrow down -->
+  <line x1="205" y1="178" x2="205" y2="216" stroke="var(--bad-border)" stroke-width="2.5" />
+  <polygon points="199,212 211,212 205,222" fill="var(--bad-border)" />
+  <text x="218" y="202" font-size="11" font-weight="600" fill="var(--bad-text)">古い方からまとめて潰す</text>
+
+  <rect x="44" y="228" width="322" height="112" rx="6" fill="var(--bad-bg)" stroke="var(--bad-border)" stroke-width="1.5" />
+  <text x="205" y="262" text-anchor="middle" font-size="14" font-weight="700" fill="var(--bad-text)">最初のルールが薄れて消える</text>
+  <text x="205" y="286" text-anchor="middle" font-size="12" fill="var(--text)">直近の作業だけを覚えているため、</text>
+  <text x="205" y="306" text-anchor="middle" font-size="12" fill="var(--text)">「やらないこと」や目的を忘れがち</text>
+  <text x="205" y="328" text-anchor="middle" font-size="11" fill="var(--muted)">例：過去のメモを全部シュレッダーにかける</text>
+
+  <!-- Right Panel: Session Anchor -->
+  <rect x="430" y="72" width="370" height="288" rx="8" fill="var(--panel)" stroke="var(--good-border)" stroke-width="1.5" />
+  <text x="615" y="98" text-anchor="middle" font-size="14" font-weight="700" fill="var(--good-text)">session-anchor（このスキル）</text>
+
+  <rect x="454" y="114" width="322" height="48" rx="6" fill="var(--card-bg)" stroke="var(--border)" stroke-width="1.2" />
+  <text x="615" y="136" text-anchor="middle" font-size="13" font-weight="600" fill="var(--text)">1. 元の発言を読み直して2つに分ける</text>
+  <text x="615" y="153" text-anchor="middle" font-size="11" fill="var(--muted)">AIの曖昧な記憶ではなく、一次ログを参照</text>
+
+  <!-- Split boxes -->
+  <line x1="540" y1="162" x2="525" y2="176" stroke="var(--border)" stroke-width="1.8" />
+  <line x1="680" y1="162" x2="695" y2="176" stroke="var(--good-border)" stroke-width="2" />
+
+  <rect x="454" y="178" width="144" height="52" rx="6" fill="var(--card-bg)" stroke="var(--border)" stroke-width="1.2" />
+  <text x="526" y="200" text-anchor="middle" font-size="12" font-weight="600" fill="var(--text)">ターン別ログ</text>
+  <text x="526" y="218" text-anchor="middle" font-size="10.5" fill="var(--muted)">詳しい記録は外へ逃がす</text>
+
+  <rect x="610" y="178" width="166" height="52" rx="6" fill="var(--good-bg)" stroke="var(--good-border)" stroke-width="1.5" />
+  <text x="693" y="200" text-anchor="middle" font-size="12" font-weight="700" fill="var(--good-text)">ルールカード (1枚)</text>
+  <text x="693" y="218" text-anchor="middle" font-size="10.5" fill="var(--text)">.session-anchor.md に保存</text>
+
+  <!-- Arrow down -->
+  <line x1="693" y1="230" x2="693" y2="262" stroke="var(--ok-border)" stroke-width="2.5" />
+  <polygon points="687,258 699,258 693,268" fill="var(--ok-border)" />
+  <text x="680" y="253" text-anchor="end" font-size="11" font-weight="600" fill="var(--ok-text)">2. 宣言して確認 → /compact</text>
+
+  <rect x="454" y="272" width="322" height="68" rx="6" fill="var(--ok-bg)" stroke="var(--ok-border)" stroke-width="1.5" />
+  <text x="615" y="297" text-anchor="middle" font-size="14" font-weight="700" fill="var(--ok-text)">圧縮しても、カードから即復活</text>
+  <text x="615" y="317" text-anchor="middle" font-size="12" fill="var(--text)">認識をユーザーと揃えてから再開できる</text>
+  <text x="615" y="333" text-anchor="middle" font-size="10.5" fill="var(--muted)">例：大事な「旅行のしおり」だけはポケットに残す</text>
+</svg>
